@@ -1,0 +1,6 @@
+# Minimal dependencies for local hidden-state vector extraction
+# (used by simple_extract_and_print.py)
+accelerate>=1.7.0
+torch
+transformers>=4.52.0
+tqdm>=4.67.0
